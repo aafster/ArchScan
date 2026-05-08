@@ -1,0 +1,25 @@
+{
+  "app": {
+    "projects_dir": "~/building_3d_projects",
+    "log_dir": "logs",
+    "db_path": "app.db",
+    "log_level": "INFO"
+  },
+  "colmap": {
+    "exe_dir": "colmap",
+    "use_gpu": true,
+    "camera_model": "SIMPLE_RADIAL",
+    "vocab_tree_path": ""
+  },
+  "reconstruction": {
+    "quality": "high",
+    "min_num_matches": 15
+  },
+  "export": {
+    "voxel_size": 0.0,
+    "remove_outliers": true,
+    "estimate_normals": true,
+    "normal_radius": 0.1,
+    "normal_max_nn": 30
+  }
+}

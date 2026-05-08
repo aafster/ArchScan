@@ -1,0 +1,601 @@
+2026-05-08 03:14:22 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:14:22 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\main.py", line 120, in <module>
+    main()
+  File "E:\еяиис1\PythonProject2\main.py", line 78, in main
+    window = MainWindow(cfg, db)
+             ^^^^^^^^^^^^^^^^^^^
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 251, in __init__
+    self._setup_ui()
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 261, in _setup_ui
+    from gui.panels.image_panel import ImagePanel
+ModuleNotFoundError: No module named 'gui.panels.image_panel'
+
+2026-05-08 03:16:16 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:16:16 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\main.py", line 120, in <module>
+    main()
+  File "E:\еяиис1\PythonProject2\main.py", line 78, in main
+    window = MainWindow(cfg, db)
+             ^^^^^^^^^^^^^^^^^^^
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 251, in __init__
+    self._setup_ui()
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 261, in _setup_ui
+    from gui.panels.image_panel import ImagePanel
+ModuleNotFoundError: No module named 'gui.panels.image_panel'
+
+2026-05-08 03:18:42 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:18:43 | INFO     | main                           | Главное окно отображено.
+2026-05-08 03:18:47 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 439, in _new_project
+    from gui.dialogs.new_project_dialog import NewProjectDialog
+ModuleNotFoundError: No module named 'gui.dialogs.new_project_dialog'
+
+2026-05-08 03:18:50 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 439, in _new_project
+    from gui.dialogs.new_project_dialog import NewProjectDialog
+ModuleNotFoundError: No module named 'gui.dialogs.new_project_dialog'
+
+2026-05-08 03:19:49 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 439, in _new_project
+    from gui.dialogs.new_project_dialog import NewProjectDialog
+ModuleNotFoundError: No module named 'gui.dialogs.new_project_dialog'
+
+2026-05-08 03:19:50 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 439, in _new_project
+    from gui.dialogs.new_project_dialog import NewProjectDialog
+ModuleNotFoundError: No module named 'gui.dialogs.new_project_dialog'
+
+2026-05-08 03:20:02 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:20:02 | INFO     | main                           | Главное окно отображено.
+2026-05-08 03:21:56 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 439, in _new_project
+    from gui.dialogs.new_project_dialog import NewProjectDialog
+ModuleNotFoundError: No module named 'gui.dialogs.new_project_dialog'
+
+2026-05-08 03:21:59 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 439, in _new_project
+    from gui.dialogs.new_project_dialog import NewProjectDialog
+ModuleNotFoundError: No module named 'gui.dialogs.new_project_dialog'
+
+2026-05-08 03:22:00 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 439, in _new_project
+    from gui.dialogs.new_project_dialog import NewProjectDialog
+ModuleNotFoundError: No module named 'gui.dialogs.new_project_dialog'
+
+2026-05-08 03:22:01 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 439, in _new_project
+    from gui.dialogs.new_project_dialog import NewProjectDialog
+ModuleNotFoundError: No module named 'gui.dialogs.new_project_dialog'
+
+2026-05-08 03:22:01 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 439, in _new_project
+    from gui.dialogs.new_project_dialog import NewProjectDialog
+ModuleNotFoundError: No module named 'gui.dialogs.new_project_dialog'
+
+2026-05-08 03:22:02 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 439, in _new_project
+    from gui.dialogs.new_project_dialog import NewProjectDialog
+ModuleNotFoundError: No module named 'gui.dialogs.new_project_dialog'
+
+2026-05-08 03:24:24 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:24:24 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\main.py", line 120, in <module>
+    main()
+  File "E:\еяиис1\PythonProject2\main.py", line 78, in main
+    window = MainWindow(cfg, db)
+             ^^^^^^^^^^^^^^^^^^^
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 251, in __init__
+    self._setup_ui()
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 261, in _setup_ui
+    from gui.panels.Image_panel import ImagePanel
+ModuleNotFoundError: No module named 'gui.panels.Image_panel'
+
+2026-05-08 03:24:27 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:24:27 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\main.py", line 120, in <module>
+    main()
+  File "E:\еяиис1\PythonProject2\main.py", line 78, in main
+    window = MainWindow(cfg, db)
+             ^^^^^^^^^^^^^^^^^^^
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 251, in __init__
+    self._setup_ui()
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 261, in _setup_ui
+    from gui.panels.Image_panel import ImagePanel
+ModuleNotFoundError: No module named 'gui.panels.Image_panel'
+
+2026-05-08 03:24:29 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:24:29 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\main.py", line 120, in <module>
+    main()
+  File "E:\еяиис1\PythonProject2\main.py", line 78, in main
+    window = MainWindow(cfg, db)
+             ^^^^^^^^^^^^^^^^^^^
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 251, in __init__
+    self._setup_ui()
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 261, in _setup_ui
+    from gui.panels.Image_panel import ImagePanel
+ModuleNotFoundError: No module named 'gui.panels.Image_panel'
+
+2026-05-08 03:24:30 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:24:30 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\main.py", line 120, in <module>
+    main()
+  File "E:\еяиис1\PythonProject2\main.py", line 78, in main
+    window = MainWindow(cfg, db)
+             ^^^^^^^^^^^^^^^^^^^
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 251, in __init__
+    self._setup_ui()
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 261, in _setup_ui
+    from gui.panels.Image_panel import ImagePanel
+ModuleNotFoundError: No module named 'gui.panels.Image_panel'
+
+2026-05-08 03:25:51 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:25:51 | INFO     | main                           | Главное окно отображено.
+2026-05-08 03:26:23 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 03:26:24 | ERROR    | gui.main_window                | Pipeline error: Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 34, in run
+    self._execute()
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 62, in _execute
+    fn(progress_cb=_cb)
+  File "E:\еяиис1\PythonProject2\core\pipeline.py", line 69, in run_extract
+    runner.feature_extraction(self._project.images_dir, db, progress_cb)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 186, in feature_extraction
+    self._run(args, progress_cb, 0, 20)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 157, in _run
+    raise RuntimeError(
+RuntimeError: COLMAP завершился с кодом 1.
+Последние строки:
+E20260508 03:26:24.044504 18708 base_option_manager.cc:265] Failed to parse options - unrecognised option '--SiftExtraction.use_gpu'.
+
+2026-05-08 03:28:28 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:28:28 | INFO     | main                           | Главное окно отображено.
+2026-05-08 03:28:40 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 03:29:06 | INFO     | gui.main_window                | Pipeline запущен: ['match']
+2026-05-08 03:29:06 | ERROR    | gui.main_window                | Pipeline error: Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 34, in run
+    self._execute()
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 62, in _execute
+    fn(progress_cb=_cb)
+  File "E:\еяиис1\PythonProject2\core\pipeline.py", line 84, in run_match
+    runner.matching(db, progress_cb)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 201, in matching
+    self._run(args, progress_cb, 20, 40)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 142, in _run
+    raise RuntimeError(
+RuntimeError: COLMAP завершился с кодом 1.
+Последние строки:
+E20260508 03:29:06.635562  5384 base_option_manager.cc:265] Failed to parse options - unrecognised option '--SiftMatching.min_num_matches'.
+
+2026-05-08 03:29:57 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:29:57 | INFO     | main                           | Главное окно отображено.
+2026-05-08 03:30:07 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 03:30:16 | INFO     | gui.main_window                | Pipeline запущен: ['match']
+2026-05-08 03:30:16 | ERROR    | gui.main_window                | Pipeline error: Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 34, in run
+    self._execute()
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 62, in _execute
+    fn(progress_cb=_cb)
+  File "E:\еяиис1\PythonProject2\core\pipeline.py", line 84, in run_match
+    runner.matching(db, progress_cb)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 200, in matching
+    self._run(args, progress_cb, 20, 40)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 142, in _run
+    raise RuntimeError(
+RuntimeError: COLMAP завершился с кодом 1.
+Последние строки:
+E20260508 03:30:16.467400  9268 base_option_manager.cc:265] Failed to parse options - unrecognised option '--SiftMatching.min_num_matches'.
+
+2026-05-08 03:31:23 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:31:23 | INFO     | main                           | Главное окно отображено.
+2026-05-08 03:31:37 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 03:31:42 | INFO     | gui.main_window                | Pipeline запущен: ['match']
+2026-05-08 03:31:50 | INFO     | gui.main_window                | Pipeline запущен: ['sparse']
+2026-05-08 03:32:52 | INFO     | gui.main_window                | Pipeline запущен: ['dense']
+2026-05-08 03:41:37 | ERROR    | gui.main_window                | Pipeline error: Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 34, in run
+    self._execute()
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 62, in _execute
+    fn(progress_cb=_cb)
+  File "E:\еяиис1\PythonProject2\core\pipeline.py", line 129, in run_dense
+    runner.dense_reconstruction(self._project.dense_dir, progress_cb)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 263, in dense_reconstruction
+    self._run(args, progress_cb, 70, 85)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 137, in _run
+    raise InterruptedError("Отменено пользователем.")
+InterruptedError: Отменено пользователем.
+
+2026-05-08 03:46:07 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:46:08 | INFO     | main                           | Главное окно отображено.
+2026-05-08 03:46:25 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 03:46:37 | INFO     | gui.main_window                | Pipeline запущен: ['match']
+2026-05-08 03:46:47 | INFO     | gui.main_window                | Pipeline запущен: ['sparse']
+2026-05-08 03:47:38 | INFO     | gui.main_window                | Pipeline запущен: ['dense']
+2026-05-08 03:47:59 | ERROR    | gui.main_window                | Pipeline error: Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 34, in run
+    self._execute()
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 62, in _execute
+    fn(progress_cb=_cb)
+  File "E:\еяиис1\PythonProject2\core\pipeline.py", line 129, in run_dense
+    runner.dense_reconstruction(self._project.dense_dir, progress_cb)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 263, in dense_reconstruction
+    self._run(args, progress_cb, 70, 85)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 142, in _run
+    raise RuntimeError(
+RuntimeError: COLMAP завершился с кодом 3221226505.
+Последние строки:
+I20260508 03:47:57.408345 21272 patch_match_options.cc:53] sigma_spatial: 5
+I20260508 03:47:57.408358 21272 patch_match_options.cc:54] sigma_color: 0.2
+I20260508 03:47:57.408372 21272 patch_match_options.cc:55] num_samples: 15
+I20260508 03:47:57.408384 21272 patch_match_options.cc:56] ncc_sigma: 0.6
+I20260508 03:47:57.408396 21272 patch_match_options.cc:57] min_triangulation_angle: 1
+I20260508 03:47:57.408410 21272 patch_match_options.cc:58] incident_angle_sigma: 0.9
+I20260508 03:47:57.408422 21272 patch_match_options.cc:59] num_iterations: 5
+I20260508 03:47:57.408434 21272 patch_match_options.cc:60] geom_consistency: 1
+I20260508 03:47:57.408447 21272 patch_match_options.cc:61] geom_consistency_regularizer: 0.3
+I20260508 03:47:57.408515 21272 patch_match_options.cc:62] geom_consistency_max_cost: 3
+I20260508 03:47:57.408530 21272 patch_match_options.cc:63] filter: 1
+I20260508 03:47:57.408545 21272 patch_match_options.cc:64] filter_min_ncc: 0.1
+I20260508 03:47:57.408559 21272 patch_match_options.cc:65] filter_min_triangulation_angle: 3
+I20260508 03:47:57.408572 21272 patch_match_options.cc:66] filter_min_num_consistent: 2
+I20260508 03:47:57.408588 21272 patch_match_options.cc:67] filter_geom_consistency_max_cost: 1
+I20260508 03:47:57.408601 21272 patch_match_options.cc:68] write_consistency_graph: 0
+I20260508 03:47:57.408616 21272 patch_match_options.cc:69] allow_missing_files: 0
+I20260508 03:47:57.408628 21272 patch_match_options.cc:70] num_threads: -1
+I20260508 03:47:57.408643 21272 patch_match.cc:129] --- PatchMatch::Run ---
+E20260508 03:47:57.408683 21272 patch_match.cc:114] Check failed: image.GetWidth() == depth_map.GetWidth() (1543 vs. 1541) 0
+
+2026-05-08 03:49:05 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:49:05 | INFO     | main                           | Главное окно отображено.
+2026-05-08 03:49:29 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 03:49:33 | INFO     | gui.main_window                | Pipeline запущен: ['match']
+2026-05-08 03:49:39 | INFO     | gui.main_window                | Pipeline запущен: ['sparse']
+2026-05-08 03:50:21 | INFO     | gui.main_window                | Pipeline запущен: ['dense']
+2026-05-08 03:50:47 | ERROR    | gui.main_window                | Pipeline error: Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 34, in run
+    self._execute()
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 62, in _execute
+    fn(progress_cb=_cb)
+  File "E:\еяиис1\PythonProject2\core\pipeline.py", line 129, in run_dense
+    runner.dense_reconstruction(self._project.dense_dir, progress_cb)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 264, in dense_reconstruction
+    self._run(args, progress_cb, 70, 85)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 142, in _run
+    raise RuntimeError(
+RuntimeError: COLMAP завершился с кодом 3221226505.
+Последние строки:
+I20260508 03:50:45.193070  3416 patch_match_options.cc:53] sigma_spatial: 5
+I20260508 03:50:45.193082  3416 patch_match_options.cc:54] sigma_color: 0.2
+I20260508 03:50:45.193092  3416 patch_match_options.cc:55] num_samples: 15
+I20260508 03:50:45.193102  3416 patch_match_options.cc:56] ncc_sigma: 0.6
+I20260508 03:50:45.193112  3416 patch_match_options.cc:57] min_triangulation_angle: 1
+I20260508 03:50:45.193122  3416 patch_match_options.cc:58] incident_angle_sigma: 0.9
+I20260508 03:50:45.193134  3416 patch_match_options.cc:59] num_iterations: 5
+I20260508 03:50:45.193143  3416 patch_match_options.cc:60] geom_consistency: 1
+I20260508 03:50:45.193154  3416 patch_match_options.cc:61] geom_consistency_regularizer: 0.3
+I20260508 03:50:45.193164  3416 patch_match_options.cc:62] geom_consistency_max_cost: 3
+I20260508 03:50:45.193175  3416 patch_match_options.cc:63] filter: 1
+I20260508 03:50:45.193185  3416 patch_match_options.cc:64] filter_min_ncc: 0.1
+I20260508 03:50:45.193196  3416 patch_match_options.cc:65] filter_min_triangulation_angle: 3
+I20260508 03:50:45.193207  3416 patch_match_options.cc:66] filter_min_num_consistent: 2
+I20260508 03:50:45.193217  3416 patch_match_options.cc:67] filter_geom_consistency_max_cost: 1
+I20260508 03:50:45.193227  3416 patch_match_options.cc:68] write_consistency_graph: 0
+I20260508 03:50:45.193237  3416 patch_match_options.cc:69] allow_missing_files: 0
+I20260508 03:50:45.193247  3416 patch_match_options.cc:70] num_threads: -1
+I20260508 03:50:45.193259  3416 patch_match.cc:129] --- PatchMatch::Run ---
+E20260508 03:50:45.193303  3416 patch_match.cc:114] Check failed: image.GetWidth() == depth_map.GetWidth() (1000 vs. 1541) 0
+
+2026-05-08 03:52:39 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 03:52:39 | INFO     | main                           | Главное окно отображено.
+2026-05-08 03:53:06 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 03:53:11 | INFO     | gui.main_window                | Pipeline запущен: ['match']
+2026-05-08 03:53:17 | INFO     | gui.main_window                | Pipeline запущен: ['sparse']
+2026-05-08 03:54:10 | INFO     | gui.main_window                | Pipeline запущен: ['dense']
+2026-05-08 04:10:54 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 600, in _export
+    from gui.dialogs.export_dialog import ExportDialog
+ModuleNotFoundError: No module named 'gui.dialogs.export_dialog'
+
+2026-05-08 04:10:56 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 600, in _export
+    from gui.dialogs.export_dialog import ExportDialog
+ModuleNotFoundError: No module named 'gui.dialogs.export_dialog'
+
+2026-05-08 04:11:07 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 600, in _export
+    from gui.dialogs.export_dialog import ExportDialog
+ModuleNotFoundError: No module named 'gui.dialogs.export_dialog'
+
+2026-05-08 04:11:10 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 600, in _export
+    from gui.dialogs.export_dialog import ExportDialog
+ModuleNotFoundError: No module named 'gui.dialogs.export_dialog'
+
+2026-05-08 04:11:39 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 600, in _export
+    from gui.dialogs.export_dialog import ExportDialog
+ModuleNotFoundError: No module named 'gui.dialogs.export_dialog'
+
+2026-05-08 04:20:14 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 04:20:15 | INFO     | main                           | Главное окно отображено.
+2026-05-08 04:42:06 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 04:42:07 | INFO     | main                           | Главное окно отображено.
+2026-05-08 04:45:02 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 04:45:02 | INFO     | main                           | Главное окно отображено.
+2026-05-08 04:45:14 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 04:45:14 | INFO     | main                           | Главное окно отображено.
+2026-05-08 04:45:51 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 04:46:00 | INFO     | gui.main_window                | Pipeline запущен: ['match']
+2026-05-08 04:46:08 | INFO     | gui.main_window                | Pipeline запущен: ['sparse']
+2026-05-08 04:46:53 | INFO     | gui.main_window                | Pipeline запущен: ['dense']
+2026-05-08 05:03:05 | INFO     | gui.main_window                | Pipeline запущен: ['dense']
+2026-05-08 05:03:16 | ERROR    | gui.main_window                | Pipeline error: Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 34, in run
+    self._execute()
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 62, in _execute
+    fn(progress_cb=_cb)
+  File "E:\еяиис1\PythonProject2\core\pipeline.py", line 129, in run_dense
+    runner.dense_reconstruction(self._project.dense_dir, progress_cb)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 273, in dense_reconstruction
+    self._run(args, progress_cb, 70, 85)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 137, in _run
+    raise InterruptedError("Отменено пользователем.")
+InterruptedError: Отменено пользователем.
+
+2026-05-08 05:19:05 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 05:19:05 | INFO     | main                           | Главное окно отображено.
+2026-05-08 05:19:39 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 05:19:39 | INFO     | main                           | Главное окно отображено.
+2026-05-08 05:20:18 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 05:21:30 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 05:21:30 | INFO     | main                           | Главное окно отображено.
+2026-05-08 05:21:53 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 369, in <lambda>
+    act.triggered.connect(lambda checked, s=stage: self._run_stage(s))
+                                                   ^^^^^^^^^^^^^^^^^^
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 541, in _run_stage
+    self._run_stages([stage])
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:22:04 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 369, in <lambda>
+    act.triggered.connect(lambda checked, s=stage: self._run_stage(s))
+                                                   ^^^^^^^^^^^^^^^^^^
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 541, in _run_stage
+    self._run_stages([stage])
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:23:57 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 05:23:57 | INFO     | main                           | Главное окно отображено.
+2026-05-08 05:24:22 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 369, in <lambda>
+    act.triggered.connect(lambda checked, s=stage: self._run_stage(s))
+                                                   ^^^^^^^^^^^^^^^^^^
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 541, in _run_stage
+    self._run_stages([stage])
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:24:25 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 531, in _run_all
+    self._run_stages(STAGE_ORDER)
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:24:30 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 531, in _run_all
+    self._run_stages(STAGE_ORDER)
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:24:33 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 369, in <lambda>
+    act.triggered.connect(lambda checked, s=stage: self._run_stage(s))
+                                                   ^^^^^^^^^^^^^^^^^^
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 541, in _run_stage
+    self._run_stages([stage])
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:24:47 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 531, in _run_all
+    self._run_stages(STAGE_ORDER)
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:25:43 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 05:25:43 | INFO     | main                           | Главное окно отображено.
+2026-05-08 05:26:04 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 05:26:27 | INFO     | gui.main_window                | Pipeline запущен: ['match']
+2026-05-08 05:26:31 | INFO     | gui.main_window                | Pipeline запущен: ['sparse']
+2026-05-08 05:26:31 | ERROR    | gui.main_window                | Pipeline error: Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 36, in run
+    self._execute()
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 67, in _execute
+    fn(progress_cb=_cb)
+  File "E:\еяиис1\PythonProject2\core\pipeline.py", line 99, in run_sparse
+    runner.sparse_reconstruction(
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 216, in sparse_reconstruction
+    self._run(args, progress_cb, 40, 60)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 142, in _run
+    raise RuntimeError(
+RuntimeError: COLMAP завершился с кодом 1.
+Последние строки:
+I20260508 05:26:31.879947  8160 incremental_pipeline.cc:265] Loading database
+I20260508 05:26:31.880936  8160 database_cache.cc:72] Loading rigs...
+I20260508 05:26:31.880971  8160 database_cache.cc:82]  0 in 0.000s
+I20260508 05:26:31.880983  8160 database_cache.cc:90] Loading cameras...
+I20260508 05:26:31.880999  8160 database_cache.cc:108]  0 in 0.000s
+I20260508 05:26:31.881007  8160 database_cache.cc:116] Loading frames...
+I20260508 05:26:31.881021  8160 database_cache.cc:126]  0 in 0.000s
+I20260508 05:26:31.881032  8160 database_cache.cc:134] Loading matches...
+I20260508 05:26:31.881049  8160 database_cache.cc:139]  0 in 0.000s
+I20260508 05:26:31.881057  8160 database_cache.cc:147] Loading images...
+I20260508 05:26:31.881084  8160 database_cache.cc:241]  0 in 0.000s (connected 0, loaded 0)
+I20260508 05:26:31.881096  8160 database_cache.cc:255] Loading pose priors...
+I20260508 05:26:31.881111  8160 database_cache.cc:263]  0 in 0.000s
+I20260508 05:26:31.881118  8160 database_cache.cc:271] Building correspondence graph...
+I20260508 05:26:31.881134  8160 database_cache.cc:300]  in 0.000s (ignored 0)
+I20260508 05:26:31.881142  8160 timer.cc:90] Elapsed time: 0.000 [minutes]
+W20260508 05:26:31.881156  8160 incremental_pipeline.cc:302] No images with matches
+E20260508 05:26:31.881449  8160 sfm.cc:281] Failed to create any sparse model
+
+2026-05-08 05:28:26 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 05:28:26 | INFO     | main                           | Главное окно отображено.
+2026-05-08 05:28:48 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 05:32:36 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 05:32:37 | INFO     | main                           | Главное окно отображено.
+2026-05-08 05:33:04 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 369, in <lambda>
+    act.triggered.connect(lambda checked, s=stage: self._run_stage(s))
+                                                   ^^^^^^^^^^^^^^^^^^
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 541, in _run_stage
+    self._run_stages([stage])
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:33:24 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 531, in _run_all
+    self._run_stages(STAGE_ORDER)
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:33:26 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 531, in _run_all
+    self._run_stages(STAGE_ORDER)
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:33:26 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 531, in _run_all
+    self._run_stages(STAGE_ORDER)
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:33:26 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 531, in _run_all
+    self._run_stages(STAGE_ORDER)
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:33:26 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 531, in _run_all
+    self._run_stages(STAGE_ORDER)
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:33:27 | CRITICAL | uncaught                       | Необработанное исключение:
+Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 531, in _run_all
+    self._run_stages(STAGE_ORDER)
+  File "E:\еяиис1\PythonProject2\gui\main_window.py", line 556, in _run_stages
+    self._worker.stage_progress.connect(self._progress_panel.update_stage_progress)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReconstructionWorker' object has no attribute 'stage_progress'
+
+2026-05-08 05:36:16 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 05:36:16 | INFO     | main                           | Главное окно отображено.
+2026-05-08 05:36:40 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 05:37:36 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 05:37:37 | INFO     | main                           | Главное окно отображено.
+2026-05-08 05:38:04 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 05:38:14 | INFO     | gui.main_window                | Pipeline запущен: ['match']
+2026-05-08 05:38:21 | INFO     | gui.main_window                | Pipeline запущен: ['sparse']
+2026-05-08 05:55:49 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 05:55:50 | INFO     | main                           | Главное окно отображено.
+2026-05-08 05:59:16 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="Fixedsys", stylename=Regular, pointsize=8.25, pixelsize=16, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("Fixedsys", lfWidth=0, lfHeight=-16) dpi=96
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="Modern", stylename=Regular, pointsize=8.25, pixelsize=46, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("Modern", lfWidth=0, lfHeight=-46) dpi=96
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="MS Sans Serif", stylename=Regular, pointsize=8.25, pixelsize=13, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("MS Sans Serif", lfWidth=0, lfHeight=-13) dpi=96
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="MS Serif", stylename=Regular, pointsize=8.25, pixelsize=11, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("MS Serif", lfWidth=0, lfHeight=-11) dpi=96
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="Roman", stylename=Regular, pointsize=8.25, pixelsize=46, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("Roman", lfWidth=0, lfHeight=-46) dpi=96
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="Script", stylename=Regular, pointsize=8.25, pixelsize=45, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("Script", lfWidth=0, lfHeight=-45) dpi=96
+2026-05-08 05:59:16 | ERROR    | gui.main_window                | Pipeline error: Traceback (most recent call last):
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 34, in run
+    self._execute()
+  File "E:\еяиис1\PythonProject2\core\worker.py", line 62, in _execute
+    fn(progress_cb=_cb)
+  File "E:\еяиис1\PythonProject2\core\pipeline.py", line 69, in run_extract
+    runner.feature_extraction(self._project.images_dir, db, progress_cb)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 173, in feature_extraction
+    self._run(args, progress_cb, 0, 20)
+  File "E:\еяиис1\PythonProject2\core\colmap_runner.py", line 142, in _run
+    raise RuntimeError(
+RuntimeError: COLMAP завершился с кодом 255.
+Последние строки:
+���।�������� ������: ���.
+
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="Fixedsys", stylename=Regular, pointsize=8.25, pixelsize=16, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("Fixedsys", lfWidth=0, lfHeight=-16) dpi=96
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="Modern", stylename=Regular, pointsize=8.25, pixelsize=46, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("Modern", lfWidth=0, lfHeight=-46) dpi=96
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="MS Sans Serif", stylename=Regular, pointsize=8.25, pixelsize=13, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("MS Sans Serif", lfWidth=0, lfHeight=-13) dpi=96
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="MS Serif", stylename=Regular, pointsize=8.25, pixelsize=11, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("MS Serif", lfWidth=0, lfHeight=-11) dpi=96
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="Roman", stylename=Regular, pointsize=8.25, pixelsize=46, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("Roman", lfWidth=0, lfHeight=-46) dpi=96
+2026-05-08 05:59:16 | WARNING  | Qt                             | DirectWrite: CreateFontFaceFromHDC() failed (Означает ошибку во входном файле, например в файле шрифта.) for QFontDef(Family="Script", stylename=Regular, pointsize=8.25, pixelsize=45, styleHint=5, weight=400, stretch=100, hintingPreference=0) LOGFONT("Script", lfWidth=0, lfHeight=-45) dpi=96
+2026-05-08 05:59:47 | INFO     | main                           | Запуск приложения v2.0
+2026-05-08 05:59:47 | INFO     | main                           | Главное окно отображено.
+2026-05-08 06:00:20 | INFO     | gui.main_window                | Pipeline запущен: ['extract']
+2026-05-08 06:00:28 | INFO     | gui.main_window                | Pipeline запущен: ['match']
+2026-05-08 06:00:35 | INFO     | gui.main_window                | Pipeline запущен: ['sparse']
+2026-05-08 06:01:50 | INFO     | gui.main_window                | Pipeline запущен: ['dense']
