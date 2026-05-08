@@ -1,0 +1,21 @@
+# COLMAP бинарники
+colmap/
+
+# Данные проектов
+building_3d_projects/
+*.db
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Результаты реконструкции
+*.ply
+*.pcd
+*.xyz
+/colmap/
+/colmap/
